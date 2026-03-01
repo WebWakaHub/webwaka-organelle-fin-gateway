@@ -1,0 +1,37 @@
+{
+  "name": "organelle-fin-gateway",
+  "version": "0.1.0",
+  "layer": "organelle",
+  "domain": "finance",
+  "description": "Payment gateway abstraction interfaces using Strategy Pattern. Pure API wrappers for Paystack and Flutterwave without business logic.",
+  "biological_dependencies": [],
+  "exports": {
+    "main": "./dist/index.js",
+    "types": "./dist/index.d.ts"
+  },
+  "governance": {
+    "doctrine_1_reusable": true,
+    "doctrine_2_mobile_first": false,
+    "doctrine_3_pwa_first": false,
+    "doctrine_4_offline_first": false,
+    "doctrine_5_nigeria_first": true,
+    "doctrine_6_africa_first": true,
+    "doctrine_7_open_source": true
+  },
+  "test_coverage": {
+    "target": "90%",
+    "current": 0,
+    "verified": false
+  },
+  "deployment": {
+    "npm": "@webwaka/organelle-fin-gateway",
+    "docker": "webwakahub/organelle-fin-gateway:latest",
+    "status": "pending"
+  },
+  "created_at": "2026-03-01T05:00:00Z",
+  "last_updated": "2026-03-01T05:00:00Z",
+  "maintainers": [
+    "webwakaagent6"
+  ],
+  "implementation_notes": "Pure abstraction layer with no business logic. Both Paystack and Flutterwave implementations follow identical interface contract. Webhook signature verification is cryptographically secure (SHA512 for Paystack, SHA256 for Flutterwave)."
+}
